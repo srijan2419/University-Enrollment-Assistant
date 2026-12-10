@@ -1,0 +1,2 @@
+PIPELINE BLOCKED: selection: source must be an HTTPS University of Waterloo policy URL
+Exit code: 2

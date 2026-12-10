@@ -1,0 +1,37 @@
+UNIVERSITY ENROLLMENT ASSISTANT | December 10, 2026
+Jefferey • Olu • Srijan
+
+1. Unzip everything and open the University-Enrollment-Assistant folder.
+2. Start Docker Desktop in Linux containers mode. Open PowerShell in this folder.
+3. Run these three commands in order:
+
+docker load -i Enrollment-Offline-Image-amd64.tar.gz
+docker compose up --no-build -d --wait
+docker compose exec app python -m tools.showcase
+
+Open http://localhost:8080 to use the browser interface. The third command walks
+through the evidence with Enter prompts. The image is for Intel/AMD Linux containers,
+including Docker Desktop on a Windows x64 laptop. If using a different architecture,
+build from the Dockerfile instead. The README has the source-build command.
+
+Open docs/Enrollment-Presentation.pptx in PowerPoint Presenter View.
+Use docs/presenter-guide.md for the 8:50 three-person rehearsal.
+Enrollment-Demo-Backup.mp4 is a silent screen recording with actual responses,
+tests, the paired-phrasing evaluation, live metrics and rollback evidence.
+
+The report PDF and editable Word version are in docs. Group-authored decisions,
+weekly scorecards, maturity ratings, SLOs, cost figures, real decision dates and
+sign-off need the team's input before submission. The report has a cover and
+14 body pages. Each student completes a separate evaluation in Individual-Peer-Forms.
+Do not publish completed forms to a group repository.
+
+The Git history contains the AI-assisted implementation snapshot. Human members
+must make their own meaningful commits and report contributions. Only commits
+within an allowed submission window count under the written project brief.
+
+The original brief sets a 24-hour freeze before the assigned presentation slot.
+The new competition post sets 7–10 minutes, no questions, and a 3:10 p.m. class
+start. Verify whether the instructor accepts a new submission at this point.
+
+For verification, raw test, HTTP, workload and rollback records are in evidence/.
+The observed local container results do not certify a Cloud Run deployment.

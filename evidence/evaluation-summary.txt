@@ -1,0 +1,45 @@
+{
+  "release": "1.1",
+  "as_of": "2026-12-10",
+  "counts": {
+    "direct": [
+      28,
+      28
+    ],
+    "formal": [
+      16,
+      16
+    ],
+    "all": [
+      48,
+      48
+    ],
+    "conversational": [
+      16,
+      16
+    ],
+    "sensitive": [
+      6,
+      6
+    ],
+    "out_of_scope": [
+      6,
+      6
+    ],
+    "unpaired": [
+      16,
+      16
+    ],
+    "ambiguous": [
+      4,
+      4
+    ],
+    "multi": [
+      4,
+      4
+    ]
+  },
+  "phrasing_gap_pp": 0.0,
+  "engineering_fixture_limit_pp": 10,
+  "fixture_pass": true
+}

@@ -1,0 +1,9 @@
+# Group completion and individual evaluations
+
+**Submission timing.** The brief sets the report/repository/slides freeze 24 hours before the assigned slot. The competition begins Thursday, December 10 at 3:10 p.m. Toronto time and the order is announced in class. The post replaces the on-stage timing with 7–10 minutes, no Q&A. It does not explicitly waive the submission freeze. Confirm the assigned slot or updated submission arrangements with the instructor; preserve any existing frozen repository.
+
+**Group sign-off.** Fill report phase cards, maturity ladders, scoring models, the team’s actual rationale, SLOs, owners, decision dates, cost figures, final go/delay/no-go and approval conditions using the official weekly documents. The confirmed roster is Jefferey, Olu and Srijan. Confirm the speaking assignments and record who actually wrote each section. Verify the one-page runbook and CLI commands on the presentation laptop.
+
+**Contribution log** (one entry per piece of actual work). Record: member / date / what changed / report section / own commit or issue URL / reviewer. Use the existing team repository and preserve its history. Do not backdate contributions. Add the actual GitHub URL to the submission and ensure the graders have access. Include the AI-use disclosure from README.md.
+
+**Individual peer evaluation** (each student privately completes their own copy or uses the official form). Project and team: ______. Evaluator: ______. Date: ______. For each member record their name, observed contribution, evidence link, collaboration/attendance, and the score using the professor’s scale if supplied. Distinguish what you observed from what was reported. Comment on allocation of work and any unresolved issue. Signature or affirmation: ______. Submit individually through the instructor's channel. Keep completed evaluations out of the shared repository.

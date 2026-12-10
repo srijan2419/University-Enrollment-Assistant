@@ -1,0 +1,113 @@
+
+CONTAINER AND HTTP ANSWERS
+$ python -m tools.demo version
+{
+  "ready": true,
+  "release": "1.1",
+  "model": "FLAN-T5-small / ONNX INT8"
+}
+Exit 0 (expected).
+$ python -m tools.demo examples
+
+How do I become Fees Arranged?
+ANSWER  |  cited_policy  |  v1.1
+  [1] Students can pay the full term balance or use a Promissory Note for eligible financial aid. Uncovered fees must arrive by the due date.
+      https://uwaterloo.ca/finance/student-financial-services/how-become-fees-arranged
+
+How does a course drop affect refunds? Does course load affect OSAP?
+ANSWER  |  cited_policy  |  v1.1
+  [1] The date of a course drop affects refunds and grades. Check the term’s Important Dates for the applicable deadlines.
+      https://uwaterloo.ca/the-centre/academics/academics-undergraduate-students/registering-courses/dropadd-period
+  [2] Course-load or program changes can affect OSAP funding. Discuss changes with Student Awards & Financial Aid before changing courses.
+      https://uwaterloo.ca/future-students/financing/common-financing-questions
+
+I missed the registration deadline. Will changing my course load affect my OSAP?
+PARTIAL  |  unresolved_part  |  v1.1
+  [1] Course-load or program changes can affect OSAP funding. Discuss changes with Student Awards & Financial Aid before changing courses.
+      https://uwaterloo.ca/future-students/financing/common-financing-questions
+  Advisor: https://uwaterloo.ca/the-centre/
+
+What is my account balance?
+REFER  |  personal_record  |  v1.1
+  Advisor: https://uwaterloo.ca/the-centre/
+Exit 0 (expected).
+
+BROKEN PIPELINE AND AUTOMATED TESTS
+$ python -m tools.build --check-only --input data/bad_missing_source.json
+PIPELINE BLOCKED: selection: source must be an HTTPS University of Waterloo policy URL
+Exit 2 (expected).
+$ python -m pytest -q -p no:cacheprovider
+.......................                                                  [100%]
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/site-packages/starlette/testclient.py:51
+  /usr/local/lib/python3.12/site-packages/starlette/testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+23 passed, 1 warning in 1.95s
+Exit 0 (expected).
+
+PAIRED WORDING CHECK AND LIVE SERVICE SIGNAL
+$ python -m tools.evaluate
+{
+  "release": "1.1",
+  "as_of": "2026-12-10",
+  "counts": {
+    "direct": [
+      28,
+      28
+    ],
+    "formal": [
+      16,
+      16
+    ],
+    "all": [
+      48,
+      48
+    ],
+    "conversational": [
+      16,
+      16
+    ],
+    "sensitive": [
+      6,
+      6
+    ],
+    "out_of_scope": [
+      6,
+      6
+    ],
+    "unpaired": [
+      16,
+      16
+    ],
+    "ambiguous": [
+      4,
+      4
+    ],
+    "multi": [
+      4,
+      4
+    ]
+  },
+  "phrasing_gap_pp": 0.0,
+  "engineering_fixture_limit_pp": 10,
+  "fixture_pass": true
+}
+Exit 0 (expected).
+$ python -m tools.demo metrics
+{
+  "ask_requests": 332,
+  "outcomes": {
+    "answer": 247,
+    "partial": 2,
+    "refer": 83
+  },
+  "latency_sample_count": 200,
+  "server_p95_ms_last_200": 893.2
+}
+Exit 0 (expected).
+
+ROLLBACK AND RESTORE
+Release 1.0 | refer | request verified in 0.028 s
+Release 1.1 | answer | request verified in 0.107 s

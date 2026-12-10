@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+weights/
+releases/
+docs/
+evidence/
+Individual-Peer-Forms/
+*.tar.gz
+*.mp4
+__pycache__/
+**/__pycache__/
+.pytest_cache/

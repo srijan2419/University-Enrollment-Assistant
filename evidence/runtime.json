@@ -1,0 +1,11 @@
+{
+  "start_utc": "2026-12-10T07:25:55.576169+00:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.36",
+  "python": "3.12.16",
+  "uid": 65532,
+  "runner": "Charliecloud 0.38, Dockerfile-built Linux amd64 root filesystem; read-only, private tmp, explicit UID and command",
+  "affinity": 9,
+  "inference_slots": 2,
+  "ort_threads": 1,
+  "release": "1.1"
+}

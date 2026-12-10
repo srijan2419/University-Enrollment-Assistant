@@ -1,0 +1,11 @@
+*
+!requirements.lock
+!app/
+!app/**
+!tests/
+!tests/**
+!tools/
+!tools/**
+!data/
+!data/**
+**/__pycache__

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "selection",
+    "source": "https://uwaterloo.ca/the-centre/academics/academics-undergraduate-students/registering-courses",
+    "title": "Registering for courses",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "Missing course selection still leaves the Drop/Add Period to add classes or change a schedule.",
+      "Students who miss course selection can add classes during the Drop/Add Period."
+    ],
+    "aliases": [
+      "I missed course selection. Can I add a class?",
+      "missed my course wishlist",
+      "forgot to pick courses during selection"
+    ],
+    "anchors": [
+      "course selection",
+      "selection period",
+      "wishlist",
+      "wish list",
+      "pick my courses"
+    ]
+  },
+  {
+    "id": "quest",
+    "source": "https://uwaterloo.ca/the-centre/academics/academics-undergraduate-students/registering-courses",
+    "title": "Registering for courses",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "Undergraduates register for classes in Quest. Some programs have advisors add courses for students.",
+      "Quest is Waterloo’s self-registration system. In some majors, advisors add classes to student schedules."
+    ],
+    "aliases": [
+      "Which system is used to register for courses?",
+      "where do I enrol online",
+      "student portal for class registration"
+    ],
+    "anchors": [
+      "register",
+      "registration system",
+      "portal",
+      "self-register",
+      "sign up for",
+      "enrol online",
+      "enroll online",
+      "add classes online"
+    ]
+  },
+  {
+    "id": "drop",
+    "source": "https://uwaterloo.ca/the-centre/academics/academics-undergraduate-students/registering-courses/dropadd-period",
+    "title": "Drop/Add Period",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "The date of a course drop affects refunds and grades. Check the term’s Important Dates for the applicable deadlines.",
+      "Waterloo lists term-specific drop deadlines in Important Dates. The timing determines refund and grade consequences."
+    ],
+    "aliases": [
+      "where to find course drop and refund deadlines",
+      "refund when withdrawing from one course",
+      "drop course grade consequence"
+    ],
+    "anchors": [
+      "drop",
+      "withdraw",
+      "refund"
+    ]
+  },
+  {
+    "id": "fees",
+    "source": "https://uwaterloo.ca/finance/student-financial-services/how-become-fees-arranged",
+    "title": "How to become Fees Arranged",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "Students can pay the full term balance or use a Promissory Note for eligible financial aid. Uncovered fees must arrive by the due date.",
+      "To become Fees Arranged, pay the full balance or use a Promissory Note backed by eligible aid and pay any uncovered amount by the deadline."
+    ],
+    "aliases": [
+      "what does fees arranged mean",
+      "use anticipated aid to cover fees with a promissory note",
+      "pay tuition with aid"
+    ],
+    "anchors": [
+      "fees arranged",
+      "promissory",
+      "anticipated aid",
+      "pay tuition with aid",
+      "pay fees with aid"
+    ]
+  },
+  {
+    "id": "winter",
+    "source": "https://uwaterloo.ca/important-dates/undergraduate/2026-2027/tuition-and-fees-due",
+    "title": "Tuition and fees due, 2026–27",
+    "reviewed": "2026-12-10",
+    "valid_through": "2026-12-17",
+    "answers": [
+      "Waterloo’s Winter 2027 undergraduate tuition payment or Fees Arranged deadline is December 17, 2026. Allow time for payment to arrive.",
+      "For Winter 2027 undergraduate fees, payment must reach Waterloo or Fees Arranged status must be secured by December 17, 2026."
+    ],
+    "aliases": [
+      "when is winter 2027 tuition due",
+      "winter 2027 fee payment deadline",
+      "deadline for winter 2027 undergraduate tuition payments"
+    ],
+    "anchors": [
+      "winter 2027",
+      "winter term 2027",
+      "2027 winter"
+    ]
+  },
+  {
+    "id": "aid",
+    "source": "https://uwaterloo.ca/future-students/financing/common-financing-questions",
+    "title": "Common financing questions",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "Course-load or program changes can affect OSAP funding. Discuss changes with Student Awards & Financial Aid before changing courses.",
+      "Ask Student Awards & Financial Aid before changing your course load or program, since OSAP entitlement can change."
+    ],
+    "aliases": [
+      "Does course load affect OSAP funding?",
+      "changing program financial aid award",
+      "student aid change when taking fewer classes"
+    ],
+    "anchors": [
+      "osap",
+      "financial aid",
+      "funding",
+      "loan",
+      "student aid"
+    ]
+  },
+  {
+    "id": "permit",
+    "source": "https://uwaterloo.ca/the-centre/academics/academics-undergraduate-students/registering-courses/dropadd-period",
+    "title": "Drop/Add Period",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "For a class requiring instructor or department consent, get a permission number from the instructor or academic unit and enter it in Quest.",
+      "Ask the instructor or academic unit for the permission number required for a consent-only course. Use the number in Quest."
+    ],
+    "aliases": [
+      "how do I enrol in a course requiring instructor consent",
+      "what is a permission number for class registration",
+      "department approval to join a course"
+    ],
+    "anchors": [
+      "permission number",
+      "instructor consent",
+      "department consent",
+      "department approval",
+      "consent-only"
+    ]
+  }
+]

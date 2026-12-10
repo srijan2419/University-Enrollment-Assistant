@@ -1,0 +1,10 @@
+{
+  "ask_requests": 334,
+  "outcomes": {
+    "answer": 248,
+    "partial": 2,
+    "refer": 84
+  },
+  "latency_sample_count": 200,
+  "server_p95_ms_last_200": 893.2
+}

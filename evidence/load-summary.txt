@@ -1,0 +1,4 @@
+{'users': 1, 'requests': 80, 'p95_ms': 129.7, 'errors': 0, 'error_pct': 0.0, 'outcome_mismatches': 0, 'requests_s': 11.99, 'elapsed_s': 6.67}
+{'users': 5, 'requests': 80, 'p95_ms': 289.9, 'errors': 0, 'error_pct': 0.0, 'outcome_mismatches': 0, 'requests_s': 24.12, 'elapsed_s': 3.317}
+{'users': 10, 'requests': 80, 'p95_ms': 618.1, 'errors': 0, 'error_pct': 0.0, 'outcome_mismatches': 0, 'requests_s': 22.16, 'elapsed_s': 3.61}
+{'users': 20, 'requests': 80, 'p95_ms': 908.4, 'errors': 0, 'error_pct': 0.0, 'outcome_mismatches': 0, 'requests_s': 23.01, 'elapsed_s': 3.477}

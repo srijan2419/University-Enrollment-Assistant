@@ -1,0 +1,5 @@
+{
+  "ready": true,
+  "release": "1.1",
+  "model": "FLAN-T5-small / ONNX INT8"
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "selection",
+    "source": "",
+    "title": "Registering for courses",
+    "reviewed": "2026-12-10",
+    "valid_through": "2027-04-30",
+    "answers": [
+      "Missing course selection still leaves the Drop/Add Period to add classes or change a schedule.",
+      "Students who miss course selection can add classes during the Drop/Add Period."
+    ],
+    "aliases": [
+      "I missed course selection. Can I add a class?",
+      "missed my course wishlist",
+      "forgot to pick courses during selection"
+    ],
+    "anchors": [
+      "course selection",
+      "selection period",
+      "wishlist",
+      "wish list",
+      "pick my courses"
+    ]
+  }
+]

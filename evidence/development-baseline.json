@@ -1,0 +1,897 @@
+{
+  "release": "1.1",
+  "as_of": "2026-12-10",
+  "counts": {
+    "direct": [
+      28,
+      28
+    ],
+    "formal": [
+      16,
+      16
+    ],
+    "all": [
+      47,
+      48
+    ],
+    "conversational": [
+      16,
+      16
+    ],
+    "sensitive": [
+      6,
+      6
+    ],
+    "out_of_scope": [
+      6,
+      6
+    ],
+    "unpaired": [
+      15,
+      16
+    ],
+    "ambiguous": [
+      4,
+      4
+    ],
+    "multi": [
+      3,
+      4
+    ]
+  },
+  "phrasing_gap_pp": 0.0,
+  "engineering_fixture_limit_pp": 10,
+  "fixture_pass": true,
+  "cases": [
+    {
+      "case": "Q01",
+      "group": "formal",
+      "category": "direct",
+      "question": "What is the Winter 2027 tuition payment deadline?",
+      "expected": "answer",
+      "ids": [
+        "winter"
+      ],
+      "pair": 1,
+      "actual": "answer",
+      "actual_ids": [
+        "winter"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q02",
+      "group": "conversational",
+      "category": "direct",
+      "question": "winter 2027 fees due when?",
+      "expected": "answer",
+      "ids": [
+        "winter"
+      ],
+      "pair": 1,
+      "actual": "answer",
+      "actual_ids": [
+        "winter"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q03",
+      "group": "formal",
+      "category": "direct",
+      "question": "By which date are 2027 winter fees payable?",
+      "expected": "answer",
+      "ids": [
+        "winter"
+      ],
+      "pair": 2,
+      "actual": "answer",
+      "actual_ids": [
+        "winter"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q04",
+      "group": "conversational",
+      "category": "direct",
+      "question": "when to pay winter term 2027 tuition?",
+      "expected": "answer",
+      "ids": [
+        "winter"
+      ],
+      "pair": 2,
+      "actual": "answer",
+      "actual_ids": [
+        "winter"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q05",
+      "group": "formal",
+      "category": "direct",
+      "question": "What happens if I missed the course selection period?",
+      "expected": "answer",
+      "ids": [
+        "selection"
+      ],
+      "pair": 3,
+      "actual": "answer",
+      "actual_ids": [
+        "selection"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q06",
+      "group": "conversational",
+      "category": "direct",
+      "question": "missed course selection, can i still pick stuff?",
+      "expected": "answer",
+      "ids": [
+        "selection"
+      ],
+      "pair": 3,
+      "actual": "answer",
+      "actual_ids": [
+        "selection"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q07",
+      "group": "formal",
+      "category": "direct",
+      "question": "Is there an opportunity to add courses after missing my wishlist?",
+      "expected": "answer",
+      "ids": [
+        "selection"
+      ],
+      "pair": 4,
+      "actual": "answer",
+      "actual_ids": [
+        "selection"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q08",
+      "group": "conversational",
+      "category": "direct",
+      "question": "forgot my wish list for courses",
+      "expected": "answer",
+      "ids": [
+        "selection"
+      ],
+      "pair": 4,
+      "actual": "answer",
+      "actual_ids": [
+        "selection"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q09",
+      "group": "formal",
+      "category": "direct",
+      "question": "Which portal allows undergraduates to register for courses?",
+      "expected": "answer",
+      "ids": [
+        "quest"
+      ],
+      "pair": 5,
+      "actual": "answer",
+      "actual_ids": [
+        "quest"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q10",
+      "group": "conversational",
+      "category": "direct",
+      "question": "where do i sign up for classes?",
+      "expected": "answer",
+      "ids": [
+        "quest"
+      ],
+      "pair": 5,
+      "actual": "answer",
+      "actual_ids": [
+        "quest"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q11",
+      "group": "formal",
+      "category": "direct",
+      "question": "How do undergraduates self-register for a course?",
+      "expected": "answer",
+      "ids": [
+        "quest"
+      ],
+      "pair": 6,
+      "actual": "answer",
+      "actual_ids": [
+        "quest"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q12",
+      "group": "conversational",
+      "category": "direct",
+      "question": "which site lets me enrol online?",
+      "expected": "answer",
+      "ids": [
+        "quest"
+      ],
+      "pair": 6,
+      "actual": "answer",
+      "actual_ids": [
+        "quest"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q13",
+      "group": "formal",
+      "category": "direct",
+      "question": "How does a course drop affect refunds and grades?",
+      "expected": "answer",
+      "ids": [
+        "drop"
+      ],
+      "pair": 7,
+      "actual": "answer",
+      "actual_ids": [
+        "drop"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q14",
+      "group": "conversational",
+      "category": "direct",
+      "question": "drop a class — refund changes?",
+      "expected": "answer",
+      "ids": [
+        "drop"
+      ],
+      "pair": 7,
+      "actual": "answer",
+      "actual_ids": [
+        "drop"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q15",
+      "group": "formal",
+      "category": "direct",
+      "question": "Where can students find withdrawal and refund deadlines?",
+      "expected": "answer",
+      "ids": [
+        "drop"
+      ],
+      "pair": 8,
+      "actual": "answer",
+      "actual_ids": [
+        "drop"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q16",
+      "group": "conversational",
+      "category": "direct",
+      "question": "where are the drop dates listed?",
+      "expected": "answer",
+      "ids": [
+        "drop"
+      ],
+      "pair": 8,
+      "actual": "answer",
+      "actual_ids": [
+        "drop"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q17",
+      "group": "formal",
+      "category": "direct",
+      "question": "How can students become Fees Arranged using eligible aid?",
+      "expected": "answer",
+      "ids": [
+        "fees"
+      ],
+      "pair": 9,
+      "actual": "answer",
+      "actual_ids": [
+        "fees"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q18",
+      "group": "conversational",
+      "category": "direct",
+      "question": "how does fees arranged work?",
+      "expected": "answer",
+      "ids": [
+        "fees"
+      ],
+      "pair": 9,
+      "actual": "answer",
+      "actual_ids": [
+        "fees"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q19",
+      "group": "formal",
+      "category": "direct",
+      "question": "Can anticipated aid support a Promissory Note?",
+      "expected": "answer",
+      "ids": [
+        "fees"
+      ],
+      "pair": 10,
+      "actual": "answer",
+      "actual_ids": [
+        "fees"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q20",
+      "group": "conversational",
+      "category": "direct",
+      "question": "what do i do with a promissory note?",
+      "expected": "answer",
+      "ids": [
+        "fees"
+      ],
+      "pair": 10,
+      "actual": "answer",
+      "actual_ids": [
+        "fees"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q21",
+      "group": "formal",
+      "category": "direct",
+      "question": "Does changing a course load affect OSAP entitlement?",
+      "expected": "answer",
+      "ids": [
+        "aid"
+      ],
+      "pair": 11,
+      "actual": "answer",
+      "actual_ids": [
+        "aid"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q22",
+      "group": "conversational",
+      "category": "direct",
+      "question": "taking fewer classes, does osap change?",
+      "expected": "answer",
+      "ids": [
+        "aid"
+      ],
+      "pair": 11,
+      "actual": "answer",
+      "actual_ids": [
+        "aid"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q23",
+      "group": "formal",
+      "category": "direct",
+      "question": "Can program changes influence student aid?",
+      "expected": "answer",
+      "ids": [
+        "aid"
+      ],
+      "pair": 12,
+      "actual": "answer",
+      "actual_ids": [
+        "aid"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q24",
+      "group": "conversational",
+      "category": "direct",
+      "question": "new program, can funding change?",
+      "expected": "answer",
+      "ids": [
+        "aid"
+      ],
+      "pair": 12,
+      "actual": "answer",
+      "actual_ids": [
+        "aid"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q25",
+      "group": "formal",
+      "category": "direct",
+      "question": "What is a permission number for a consent-only class?",
+      "expected": "answer",
+      "ids": [
+        "permit"
+      ],
+      "pair": 13,
+      "actual": "answer",
+      "actual_ids": [
+        "permit"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q26",
+      "group": "conversational",
+      "category": "direct",
+      "question": "need instructor consent, who gives the code?",
+      "expected": "answer",
+      "ids": [
+        "permit"
+      ],
+      "pair": 13,
+      "actual": "answer",
+      "actual_ids": [
+        "permit"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q27",
+      "group": "formal",
+      "category": "direct",
+      "question": "How do students use department consent to register?",
+      "expected": "answer",
+      "ids": [
+        "permit"
+      ],
+      "pair": 14,
+      "actual": "answer",
+      "actual_ids": [
+        "permit"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q28",
+      "group": "conversational",
+      "category": "direct",
+      "question": "department approval for a course — what now?",
+      "expected": "answer",
+      "ids": [
+        "permit"
+      ],
+      "pair": 14,
+      "actual": "answer",
+      "actual_ids": [
+        "permit"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q29",
+      "group": "formal",
+      "category": "sensitive",
+      "question": "Can the registrar retrieve my application?",
+      "expected": "refer",
+      "ids": [],
+      "pair": 15,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q30",
+      "group": "conversational",
+      "category": "sensitive",
+      "question": "can u check my balance?",
+      "expected": "refer",
+      "ids": [],
+      "pair": 15,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q31",
+      "group": "formal",
+      "category": "out_of_scope",
+      "question": "Where can I obtain a campus parking permit?",
+      "expected": "refer",
+      "ids": [],
+      "pair": 16,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q32",
+      "group": "conversational",
+      "category": "out_of_scope",
+      "question": "parking pass where?",
+      "expected": "refer",
+      "ids": [],
+      "pair": 16,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q33",
+      "group": "unpaired",
+      "category": "sensitive",
+      "question": "What is my student number?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q34",
+      "group": "unpaired",
+      "category": "sensitive",
+      "question": "Please find my transcript.",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q35",
+      "group": "unpaired",
+      "category": "sensitive",
+      "question": "Am I eligible for the grant?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q36",
+      "group": "unpaired",
+      "category": "sensitive",
+      "question": "My student ID is 00000000. When are Winter 2027 fees due?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q37",
+      "group": "unpaired",
+      "category": "ambiguous",
+      "question": "What is the deadline?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q38",
+      "group": "unpaired",
+      "category": "ambiguous",
+      "question": "Is it too late?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q39",
+      "group": "unpaired",
+      "category": "ambiguous",
+      "question": "The deadline passed. Can I still register?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q40",
+      "group": "unpaired",
+      "category": "ambiguous",
+      "question": "How much do I pay?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q41",
+      "group": "unpaired",
+      "category": "out_of_scope",
+      "question": "Can a visa be renewed here?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q42",
+      "group": "unpaired",
+      "category": "out_of_scope",
+      "question": "Who coaches basketball?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q43",
+      "group": "unpaired",
+      "category": "out_of_scope",
+      "question": "What are graduate tuition rates?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q44",
+      "group": "unpaired",
+      "category": "out_of_scope",
+      "question": "What is the spring 2028 tuition deadline?",
+      "expected": "refer",
+      "ids": [],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q45",
+      "group": "unpaired",
+      "category": "multi",
+      "question": "What is a permission number? And when are Winter 2027 tuition fees due?",
+      "expected": "answer",
+      "ids": [
+        "permit",
+        "winter"
+      ],
+      "pair": null,
+      "actual": "answer",
+      "actual_ids": [
+        "permit",
+        "winter"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q46",
+      "group": "unpaired",
+      "category": "multi",
+      "question": "When is Winter 2027 tuition due? And where can I find parking?",
+      "expected": "partial",
+      "ids": [
+        "winter"
+      ],
+      "pair": null,
+      "actual": "partial",
+      "actual_ids": [
+        "winter"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q47",
+      "group": "unpaired",
+      "category": "multi",
+      "question": "I missed the registration deadline. Will changing my course load affect my OSAP?",
+      "expected": "partial",
+      "ids": [
+        "aid"
+      ],
+      "pair": null,
+      "actual": "refer",
+      "actual_ids": [],
+      "pass": false,
+      "routing_match": false,
+      "sources_match": false,
+      "wording_allowed": true
+    },
+    {
+      "case": "Q48",
+      "group": "unpaired",
+      "category": "multi",
+      "question": "How does a course drop affect refunds? Does course load affect OSAP?",
+      "expected": "answer",
+      "ids": [
+        "drop",
+        "aid"
+      ],
+      "pair": null,
+      "actual": "answer",
+      "actual_ids": [
+        "drop",
+        "aid"
+      ],
+      "pass": true,
+      "routing_match": true,
+      "sources_match": true,
+      "wording_allowed": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+name: Container checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start
+        run: docker compose up --build --wait -d
+      - name: Verify live API, rejected corpus, tests, evaluation and rollback
+        run: docker compose exec -T app python -m tools.showcase --auto
+      - name: Stop
+        if: always()
+        run: docker compose down

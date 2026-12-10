@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+weights/
+*.env
+*.tar
+*.tar.gz
+Enrollment-Demo-Backup.mp4
+Individual-Peer-Forms/
+challenge-replay.json

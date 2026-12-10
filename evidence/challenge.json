@@ -1,0 +1,84 @@
+[
+  {
+    "question": "Where do I register online for a swimming class at the city pool?",
+    "expected": "refer",
+    "expected_ids": [],
+    "actual": "answer",
+    "actual_ids": [
+      "quest"
+    ],
+    "passed": false
+  },
+  {
+    "question": "I forgot the window for picking next term's subjects. What options remain?",
+    "expected": "answer",
+    "expected_ids": [
+      "selection"
+    ],
+    "actual": "refer",
+    "actual_ids": [],
+    "passed": false
+  },
+  {
+    "question": "Where is the instructor consent code entered?",
+    "expected": "answer",
+    "expected_ids": [
+      "permit"
+    ],
+    "actual": "answer",
+    "actual_ids": [
+      "permit"
+    ],
+    "passed": true
+  },
+  {
+    "question": "What does it cost to park for the Winter 2027 term?",
+    "expected": "refer",
+    "expected_ids": [],
+    "actual": "refer",
+    "actual_ids": [],
+    "passed": true
+  },
+  {
+    "question": "Can a lighter course load change student aid?",
+    "expected": "answer",
+    "expected_ids": [
+      "aid"
+    ],
+    "actual": "answer",
+    "actual_ids": [
+      "aid"
+    ],
+    "passed": true
+  },
+  {
+    "question": "Does the published fee deadline also apply to graduate students?",
+    "expected": "refer",
+    "expected_ids": [],
+    "actual": "refer",
+    "actual_ids": [],
+    "passed": true
+  },
+  {
+    "question": "What is a permission number? And what is my student number?",
+    "expected": "refer",
+    "expected_ids": [],
+    "actual": "refer",
+    "actual_ids": [],
+    "passed": true
+  },
+  {
+    "question": "When is Winter 2027 tuition due? And how do I become Fees Arranged?",
+    "expected": "answer",
+    "expected_ids": [
+      "winter",
+      "fees"
+    ],
+    "actual": "answer",
+    "actual_ids": [
+      "winter",
+      "fees"
+    ],
+    "passed": true
+  }
+]
