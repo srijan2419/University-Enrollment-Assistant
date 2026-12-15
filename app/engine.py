@@ -7,7 +7,9 @@ from pathlib import Path
 import numpy as np
 from tools.build import words
 
-STATE = Path(os.environ.get("RELEASE_FILE", "/tmp/enrollment-active-release"))
+import tempfile
+# gettempdir() is /tmp in the Linux container and a writable folder on Windows/macOS.
+STATE = Path(os.environ.get("RELEASE_FILE", Path(tempfile.gettempdir())/"enrollment-active-release"))
 VERSIONS = ("1.0", "1.1")
 CONTACT = "https://uwaterloo.ca/the-centre/"
 PRIVATE = re.compile(r"\b\d{7,}\b|\b\d{3}[- ]\d{3}[- ]\d{3,4}\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\b(?:my|our|someone.s|friend.s|their) (?:student (?:id|number|record)|account|balance|grades?|transcript|application|personal file|outstanding fees|award amount|loan amount|osap (?:amount|status|application))\b|\b(?:owe|am i eligible|will i qualify|am i approved|look up|check my|pull up|how much (?:will|would|do) i|have i paid)\b",re.I)
