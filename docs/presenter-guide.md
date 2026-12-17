@@ -1,6 +1,6 @@
 # Competition rehearsal | 8 minutes 50 seconds
 
-Proposed speaking order: Srijan opens, Jefferey explains and demonstrates the system, Olu runs the controls and measurements, and Srijan demonstrates recovery and closes. Confirm roles in rehearsal. All three members speak. The competition post specifies 7–10 minutes, with no Q&A.
+Proposed speaking order: Srijan opens, Jeffrey explains and demonstrates the system, Olu runs the controls and measurements, and Srijan demonstrates recovery and closes. All three members speak. The competition post specifies 7–10 minutes, with no Q&A.
 
 ## Before the group is called
 
@@ -12,21 +12,21 @@ For single-step commands below, open a shell with `docker compose exec app sh`. 
 
 Open with the question the system has to answer: when someone misses a registration deadline, what can a chatbot safely tell them about financial aid? A date might be public. A personal funding decision belongs with an advisor. Our demo shows exactly where the system draws that line.
 
-Introduce Jefferey and Olu. Keep the browser and the running container ready behind the deck.
+Introduce Jeffrey and Olu. Keep the browser and the running container ready behind the deck.
 
 ## 0:30–1:20  ·  Srijan  ·  One question crosses two offices
 
 Read the student question aloud. The registrar can publish when registration opens and closes. The financial aid office can explain that changing course load may affect OSAP. Neither page tells us whether this particular student receives an exception or what their personal award will be.
 
-The timing is concrete: Waterloo lists December 17, 2026 as the undergraduate Winter 2027 tuition deadline. That is one week after this competition. A student needs a verifiable source, and the office receiving personal cases needs the assistant to recognize its limits. Our group has no measured claim about hours saved or the number of inquiries. Hand over to Jefferey.
+The timing is concrete: Waterloo lists December 17, 2026 as the undergraduate Winter 2027 tuition deadline. That is one week after this competition. A student needs a verifiable source, and the office receiving personal cases needs the assistant to recognize its limits. Our group has no measured claim about hours saved or the number of inquiries. Hand over to Jeffrey.
 
-## 1:20–2:20  ·  Jefferey  ·  How a policy becomes a cited answer
+## 1:20–2:20  ·  Jeffrey  ·  How a policy becomes a cited answer
 
 Walk one passage through the method. At build time it needs an ID, title, official URL, date window and two source-bound wordings. The encoder embeds its passage and example questions. IDF weights are fitted on the current corpus. An invalid source stops that build before the release is written.
 
 At request time FastAPI checks input, then the personal-record guard runs before retrieval. For eligible topics, the index blends embedding similarity with lexical coverage. The pretrained FLAN-T5 decoder scores two permitted sequences. Each supported clause keeps its own citation. A clause with insufficient evidence triggers referral. Add the team’s own deciding framework question and a real alternative during rehearsal.
 
-## 2:20–4:15  ·  Jefferey  ·  Three response paths in the live demo
+## 2:20–4:15  ·  Jeffrey  ·  Three response paths in the live demo
 
 Switch to the browser at localhost:8080. Show the release in the footer. Ask “How do I become Fees Arranged?” Point to the answer and its Finance source. Next ask “How does a course drop affect refunds? Does course load affect OSAP?” Show both source links. Explain that the two passages address two different parts of the question.
 
@@ -86,7 +86,7 @@ python -m tools.demo permit
 
 Close with one verified strength and one specific weakness. The judges have seen the full local path from a checked policy record to a cited answer, plus a bad-input rejection, tests and a live release switch. The fresh swimming-class error is an example of an overly broad match.
 
-Use the team’s own final go, delay or no-go for the intended pilot and give its deciding condition. Distinguish this from the classroom demonstration. Name the owner if confirmed and refer to the team’s completed scorecards and cloud cost worksheet only if those exist. End by 8:50. No Q&A is scheduled.
+Use the team’s own final go, delay or no-go for the intended pilot and give its deciding condition. Distinguish this from the classroom demonstration. Refer to the team’s cloud cost worksheet. End by 8:50.
 
 ## If the room setup fails
 
@@ -94,4 +94,4 @@ Browser unavailable: show the same HTTP calls with python -m tools.demo examples
 
 ## Team inputs before presenting
 
-Jefferey: add one real architecture choice and its deciding course question. Olu: state the group’s approved SLO and subgroup threshold with the actual rationale. Srijan: state the group’s own final recommendation, maturity rating and release condition. Verify each against the written report. None of these judgments should be inferred from a passing fixture.
+Jeffrey: add one real architecture choice and its deciding course question. Olu: state the group’s approved SLO and subgroup threshold with the actual rationale. Srijan: state the group’s own final recommendation, maturity rating and release condition. Verify each against the written report. None of these judgments should be inferred from a passing fixture.
