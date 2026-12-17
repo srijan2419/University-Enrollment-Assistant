@@ -43,7 +43,16 @@ app=FastAPI(title="University Enrollment Assistant",lifespan=lifespan,docs_url=N
 def home(): return FileResponse(Path(__file__).with_name("index.html"))
 
 @app.get("/healthz")
-def health(): return {"ready":True,"release":active_version(),"model":"FLAN-T5-small / ONNX INT8"}
+def health():
+    from datetime import date, timedelta
+    version=active_version()
+    today=date.today()
+    soon=str(today+timedelta(days=14))
+    rows=app.state.assistant.releases[version]["rows"]
+    # Passages past valid_through are silently skipped, so surface them here.
+    return {"ready":True,"release":version,"model":"FLAN-T5-small / ONNX INT8",
+            "expired_passages":[r["id"] for r in rows if str(today)>r["valid_through"]],
+            "expiring_within_14_days":[r["id"] for r in rows if str(today)<=r["valid_through"]<=soon]}
 
 @app.get("/metrics")
 def metrics(): return app.state.metrics.get()

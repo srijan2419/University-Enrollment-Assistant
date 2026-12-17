@@ -56,6 +56,11 @@ def test_expiry(client):
     a=client.app.state.assistant.ask("Winter 2027 tuition due when?",today=date(2027,1,2))
     assert a["status"]=="refer"
 
+def test_health_reports_passage_expiry(client):
+    h=client.get("/healthz").json()
+    assert isinstance(h["expired_passages"],list) and isinstance(h["expiring_within_14_days"],list)
+    assert not set(h["expired_passages"]) & set(h["expiring_within_14_days"])
+
 def test_rollback_changes_behavior(client):
     try:
         eng.set_version("1.0")
