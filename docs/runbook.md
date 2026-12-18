@@ -9,4 +9,4 @@
 
 **Cloud target.** If a real Cloud Run rollout is involved, route traffic to a previously validated revision using the instructions in cloud-run.md. Local model pointers are per replica and reset on restart. A cloud revision rollback has not been exercised here.
 
-**Contacts for the team to confirm.** Incident lead ______ · Policy reviewer ______ · Backup ______. Local drill evidence: evidence/showcase.txt, final four lines.
+**Project contact.** For a demo incident, contact Srijan Choudhary with the release ID, time and a synthetic example. Before any student pilot, a university policy reviewer and backup must be assigned. The local rollback is recorded in evidence/showcase.txt.
